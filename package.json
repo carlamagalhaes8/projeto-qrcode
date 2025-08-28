@@ -1,0 +1,13 @@
+{
+  "name": "projeto-qrcode",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "start": "node/index.js"
+  },
+  "keywords": [],
+  "author": "Carla Magalhães",
+  "license": "ISC",
+  "description": "kit de utilidades para e-commerce"
+}
